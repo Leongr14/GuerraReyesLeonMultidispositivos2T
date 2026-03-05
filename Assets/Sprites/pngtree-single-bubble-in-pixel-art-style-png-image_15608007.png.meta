@@ -1,0 +1,3211 @@
+fileFormatVersion: 2
+guid: 18ecf568dfce6944bbda9af011fe7725
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3906620443477263199
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_0
+  - first:
+      213: -2617253103433924704
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_1
+  - first:
+      213: 5966141780887786258
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_2
+  - first:
+      213: -562621158436174059
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_3
+  - first:
+      213: 5022251242543481955
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_4
+  - first:
+      213: -411871341769217132
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_5
+  - first:
+      213: 3809132508535850779
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_6
+  - first:
+      213: 2257096745990527112
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_7
+  - first:
+      213: 4854271349411451255
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_8
+  - first:
+      213: -5511749480966835936
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_9
+  - first:
+      213: 1584112957164181915
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_10
+  - first:
+      213: 2533461892817736010
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_11
+  - first:
+      213: -4170018090701636869
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_12
+  - first:
+      213: 501068005231833681
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_13
+  - first:
+      213: -1685622566385240825
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_14
+  - first:
+      213: 3244569546278282679
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_15
+  - first:
+      213: -5379029828516763015
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_16
+  - first:
+      213: 707399856722398453
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_17
+  - first:
+      213: -2374971651783478821
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_18
+  - first:
+      213: -8135000046299739451
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_19
+  - first:
+      213: -8824611150359310224
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_20
+  - first:
+      213: -9046112695451657042
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_21
+  - first:
+      213: 76585210270282986
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_22
+  - first:
+      213: -1974193503159055386
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_23
+  - first:
+      213: 4862674170449330969
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_24
+  - first:
+      213: -830985759467268618
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_25
+  - first:
+      213: 703367062195163576
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_26
+  - first:
+      213: -397037546014692005
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_27
+  - first:
+      213: 1142284490970187595
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_28
+  - first:
+      213: 6193529182707749939
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_29
+  - first:
+      213: 7523873272369665682
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_30
+  - first:
+      213: -6178247061901453097
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_31
+  - first:
+      213: 7154650706200259396
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_32
+  - first:
+      213: 5230876943393678284
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_33
+  - first:
+      213: 6476553291739062250
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_34
+  - first:
+      213: -1547012011052625850
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_35
+  - first:
+      213: -2581128717927331031
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_36
+  - first:
+      213: -7305455111997241535
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_37
+  - first:
+      213: -301780603798553294
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_38
+  - first:
+      213: 178824840786105800
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_39
+  - first:
+      213: 1784184142519753477
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_40
+  - first:
+      213: 2483724666700919681
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_41
+  - first:
+      213: -814907917052234113
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_42
+  - first:
+      213: -2190242283440518628
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_43
+  - first:
+      213: 7903418386616088930
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_44
+  - first:
+      213: 1909224393265147622
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_45
+  - first:
+      213: -6482957559365981615
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_46
+  - first:
+      213: 8374103769994545534
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_47
+  - first:
+      213: 361375669634885726
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_48
+  - first:
+      213: 6315768766180107723
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_49
+  - first:
+      213: -3698628671459268773
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_50
+  - first:
+      213: 7642350605410328371
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_51
+  - first:
+      213: -1671057296831627548
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_52
+  - first:
+      213: 2925573769892268803
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_53
+  - first:
+      213: 997165993817088709
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_54
+  - first:
+      213: 8132209508002968781
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_55
+  - first:
+      213: -51981232825748139
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_56
+  - first:
+      213: -6300148461842129349
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_57
+  - first:
+      213: -8868900085176507586
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_58
+  - first:
+      213: 7032843831312682021
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_59
+  - first:
+      213: -473174993968111757
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_60
+  - first:
+      213: -8785476273477167335
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_61
+  - first:
+      213: 3603986441883032805
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_62
+  - first:
+      213: -7558208488778318446
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_63
+  - first:
+      213: -1016745598583479007
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_64
+  - first:
+      213: 376813962650783692
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_65
+  - first:
+      213: -1773996081725379181
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_66
+  - first:
+      213: -760463853060384380
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_67
+  - first:
+      213: -2085371662447194711
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_68
+  - first:
+      213: 7140281877224485375
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_69
+  - first:
+      213: -7201741666869965623
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_70
+  - first:
+      213: 7115246691330030633
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_71
+  - first:
+      213: -4252380569920354768
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_72
+  - first:
+      213: 4425782758766177599
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_73
+  - first:
+      213: -4659900208252229962
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_74
+  - first:
+      213: 5005615084308544346
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_75
+  - first:
+      213: 5005449343141218820
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_76
+  - first:
+      213: -5854115081354556094
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_77
+  - first:
+      213: 2138306512378470081
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_78
+  - first:
+      213: 2438991845077783839
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_79
+  - first:
+      213: -2897701623933450412
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_80
+  - first:
+      213: -4530954197383493153
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_81
+  - first:
+      213: -4725312168267629663
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_82
+  - first:
+      213: 8270758666180654702
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_83
+  - first:
+      213: -9002387516531578503
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_84
+  - first:
+      213: -3502020527422447377
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_85
+  - first:
+      213: 6141712152943500236
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_86
+  - first:
+      213: -8084531483935137915
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_87
+  - first:
+      213: -6868559783308215071
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_88
+  - first:
+      213: 3862510099096641293
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_89
+  - first:
+      213: 4970945425755680307
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_90
+  - first:
+      213: 2575883294832033674
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_91
+  - first:
+      213: 6710934766757431833
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_92
+  - first:
+      213: -14006197612279136
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_93
+  - first:
+      213: 2365459492756145901
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_94
+  - first:
+      213: -1996499618912152289
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_95
+  - first:
+      213: -6502745153758972471
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_96
+  - first:
+      213: -2400170592955048804
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_97
+  - first:
+      213: -4792302474818631734
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_98
+  - first:
+      213: 7439736696760903729
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_99
+  - first:
+      213: 4566551151766323886
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_100
+  - first:
+      213: 7452551418996674375
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_101
+  - first:
+      213: 4299089089285209827
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_102
+  - first:
+      213: 3060682148112749413
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_103
+  - first:
+      213: 8466045529687617384
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_104
+  - first:
+      213: 3463691184240947942
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_105
+  - first:
+      213: 7494086282934702067
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_106
+  - first:
+      213: -6729206149641793018
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_107
+  - first:
+      213: -1895451328668570223
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_108
+  - first:
+      213: -367056423460587735
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_109
+  - first:
+      213: 5046746606401479134
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_110
+  - first:
+      213: -5456640766516739690
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_111
+  - first:
+      213: 3612054999849625098
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_112
+  - first:
+      213: -8797891192410340628
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_113
+  - first:
+      213: -7957971940962067354
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_114
+  - first:
+      213: 983424966088466478
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_115
+  - first:
+      213: -673361940201046575
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_116
+  - first:
+      213: -2155913855784314597
+    second: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_117
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 2246
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53cdbd589a173630800000000000000
+      internalID: 3906620443477263199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_1
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 2365
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af38825b26adabd0800000000000000
+      internalID: -2617253103433924704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_2
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 2390
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213de69f65efbc250800000000000000
+      internalID: 5966141780887786258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_3
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 2246
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5170b4c890b2138f0800000000000000
+      internalID: -562621158436174059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_4
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 2365
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364819465ee92b540800000000000000
+      internalID: 5022251242543481955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_5
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 2390
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49baea4623db84af0800000000000000
+      internalID: -411871341769217132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_6
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 2246
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b170ca9b5d1ccd430800000000000000
+      internalID: 3809132508535850779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_7
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 2365
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88894782881d25f10800000000000000
+      internalID: 2257096745990527112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_8
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 2390
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7719601c216dd5340800000000000000
+      internalID: 4854271349411451255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_9
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 2246
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0213700bc055283b0800000000000000
+      internalID: -5511749480966835936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_10
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 2365
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b995ddf6756ebf510800000000000000
+      internalID: 1584112957164181915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_11
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 2390
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41d36d2b2aa82320800000000000000
+      internalID: 2533461892817736010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_12
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 2397
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfab6c4e3ae1126c0800000000000000
+      internalID: -4170018090701636869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_13
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2308
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152382c22b624f600800000000000000
+      internalID: 501068005231833681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_14
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 2346
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705b939e4377b98e0800000000000000
+      internalID: -1685622566385240825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_15
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 2308
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5a7f6dfc6070d20800000000000000
+      internalID: 3244569546278282679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_16
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 2346
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a270bced8d955b0800000000000000
+      internalID: -5379029828516763015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_17
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 2308
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fcc916fb6031d900800000000000000
+      internalID: 707399856722398453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_18
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 2346
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1b2d7add76a0fd0800000000000000
+      internalID: -2374971651783478821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_19
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 2308
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca84881f8caa1f80800000000000000
+      internalID: -8135000046299739451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_20
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 2346
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070d1edd9eea88580800000000000000
+      internalID: -8824611150359310224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_21
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2247
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacd37d8e60c57280800000000000000
+      internalID: -9046112695451657042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_22
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 2247
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4753dc7d5101100800000000000000
+      internalID: 76585210270282986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_23
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 2247
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb0256f7714a94e0800000000000000
+      internalID: -1974193503159055386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_24
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 2247
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913891cf460bb7340800000000000000
+      internalID: 4862674170449330969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_25
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 2162
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f59b81cadeb774f0800000000000000
+      internalID: -830985759467268618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_26
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 339
+        width: 1832
+        height: 1829
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b15ad0dd9cd2c900800000000000000
+      internalID: 703367062195163576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_27
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 2162
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d2d4b94707d7af0800000000000000
+      internalID: -397037546014692005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_28
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 2162
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4747b441b53adf00800000000000000
+      internalID: 1142284490970187595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_29
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 2162
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3349f491af5d3f550800000000000000
+      internalID: 6193529182707749939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_30
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 1914
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29656a6c0ea2a6860800000000000000
+      internalID: 7523873272369665682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_31
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 2085
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d853cce705724aa0800000000000000
+      internalID: -6178247061901453097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_32
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 2110
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b601b09ec6a4360800000000000000
+      internalID: 7154650706200259396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_33
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 2028
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3e2ca9ddec79840800000000000000
+      internalID: 5230876943393678284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_34
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 2065
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef5ef297e651e950800000000000000
+      internalID: 6476553291739062250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_35
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1968
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64012f9b5c8e78ae0800000000000000
+      internalID: -1547012011052625850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_36
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1998
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bc1604b1dfd2cd0800000000000000
+      internalID: -2581128717927331031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_37
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 1969
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147c7d6184fcd9a90800000000000000
+      internalID: -7305455111997241535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_38
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1645
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dfb76c32cdfcbf0800000000000000
+      internalID: -301780603798553294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_39
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 1764
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c55218ce305b7200800000000000000
+      internalID: 178824840786105800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_40
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 1789
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b56cc4602b2c810800000000000000
+      internalID: 1784184142519753477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_41
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 1796
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183759ecc66f77220800000000000000
+      internalID: 2483724666700919681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_42
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 1707
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76b277219dd0b4f0800000000000000
+      internalID: -814907917052234113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_43
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 1745
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1acc736f32ba91e0800000000000000
+      internalID: -2190242283440518628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_44
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 1646
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269fa8506259ead60800000000000000
+      internalID: 7903418386616088930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_45
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 1677
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee641d587dee7a10800000000000000
+      internalID: 1909224393265147622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_46
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1561
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aae0ca278e706a0800000000000000
+      internalID: -6482957559365981615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_47
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 1313
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79c8cac20bc63470800000000000000
+      internalID: 8374103769994545534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_48
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1484
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e586e03c14dd30500800000000000000
+      internalID: 361375669634885726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_49
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1509
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc52caffa3e16a750800000000000000
+      internalID: 6315768766180107723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_50
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1427
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b576899c1d4dbacc0800000000000000
+      internalID: -3698628671459268773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_51
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1464
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f597c72651f0a60800000000000000
+      internalID: 7642350605410328371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_52
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1367
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eeb60ffd363fc8e0800000000000000
+      internalID: -1671057296831627548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_53
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1397
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b01a6e7d9b99820800000000000000
+      internalID: 2925573769892268803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_54
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 1368
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2219b2035a6dd00800000000000000
+      internalID: 997165993817088709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_55
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1044
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4329316796bd070800000000000000
+      internalID: 8132209508002968781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_56
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 1163
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5553f6a1853574ff0800000000000000
+      internalID: -51981232825748139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_57
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 1188
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e1da38a506198a0800000000000000
+      internalID: -6300148461842129349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_58
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 1195
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e336f9aac565be480800000000000000
+      internalID: -8868900085176507586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_59
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 1106
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c8036f33ea99160800000000000000
+      internalID: 7032843831312682021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_60
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 1144
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fdee799d1fe69f0800000000000000
+      internalID: -473174993968111757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_61
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 1045
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91755c070e7b31680800000000000000
+      internalID: -8785476273477167335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_62
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 960
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec13cbf29ee30230800000000000000
+      internalID: 3603986441883032805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_63
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 712
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29db600bc69db1790800000000000000
+      internalID: -7558208488778318446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_64
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 883
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1256d79d34bc3e1f0800000000000000
+      internalID: -1016745598583479007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_65
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 908
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf05367d46ba3500800000000000000
+      internalID: 376813962650783692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_66
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 826
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39de2d376ff7167e0800000000000000
+      internalID: -1773996081725379181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_67
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 863
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4899fcd972a4275f0800000000000000
+      internalID: -760463853060384380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_68
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 766
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad4b2395854f03e0800000000000000
+      internalID: -2085371662447194711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_69
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 796
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1ff185980671360800000000000000
+      internalID: 7140281877224485375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_70
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 767
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc06164c164e0c90800000000000000
+      internalID: -7201741666869965623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_71
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 443
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cfff5ea2f6eb260800000000000000
+      internalID: 7115246691330030633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_72
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 562
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036cf18d6628cf4c0800000000000000
+      internalID: -4252380569920354768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_73
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 587
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d6e4568f98b6d30800000000000000
+      internalID: 4425782758766177599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_74
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 594
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b66b562375b45fb0800000000000000
+      internalID: -4659900208252229962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_75
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 505
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b3c86f564877540800000000000000
+      internalID: 5005615084308544346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_76
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 543
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a052758ade67540800000000000000
+      internalID: 5005449343141218820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_77
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 444
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dca95995102cea0800000000000000
+      internalID: -5854115081354556094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_78
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 475
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce193b917accad10800000000000000
+      internalID: 2138306512378470081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_79
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 359
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f159fe7292a09d120800000000000000
+      internalID: 2438991845077783839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_80
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 111
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457cf58c9bb49c7d0800000000000000
+      internalID: -2897701623933450412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_81
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 111
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9446bd921de11c0800000000000000
+      internalID: -4530954197383493153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_82
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 111
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abb3956e915c6eb0800000000000000
+      internalID: -4725312168267629663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_83
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 111
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e667ea0cf23a7c270800000000000000
+      internalID: 8270758666180654702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_84
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 282
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97969ba1048111380800000000000000
+      internalID: -9002387516531578503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_85
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 307
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0ebd282e2566fc0800000000000000
+      internalID: -3502020527422447377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_86
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 282
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb95e4b9aebb3550800000000000000
+      internalID: 6141712152943500236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_87
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 307
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f9594f279fdcf80800000000000000
+      internalID: -8084531483935137915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_88
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 282
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec316da449fda0a0800000000000000
+      internalID: -6868559783308215071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_89
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 307
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f930e78746a9530800000000000000
+      internalID: 3862510099096641293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_90
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 282
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e250c07885cf440800000000000000
+      internalID: 4970945425755680307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_91
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 307
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f735385306fb320800000000000000
+      internalID: 2575883294832033674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_92
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 225
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a45634d97022d50800000000000000
+      internalID: 6710934766757431833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_93
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 262
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa8aaeff6d3ecff0800000000000000
+      internalID: -14006197612279136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_94
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 225
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de64e4c30ecc3d020800000000000000
+      internalID: 2365459492756145901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_95
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 262
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15d98cac220b44e0800000000000000
+      internalID: -1996499618912152289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_96
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 225
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5bd455cbb91c5a0800000000000000
+      internalID: -6502745153758972471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_97
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 262
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c5396ff81e0bed0800000000000000
+      internalID: -2400170592955048804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_98
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 225
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7c5343a425e7db0800000000000000
+      internalID: -4792302474818631734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_99
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 262
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1382fd8bb114f3760800000000000000
+      internalID: 7439736696760903729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_100
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 165
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2cea1f316af5f30800000000000000
+      internalID: 4566551151766323886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_101
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 195
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f41afb708cc6760800000000000000
+      internalID: 7452551418996674375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_102
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 165
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee3a98cfbe69ab30800000000000000
+      internalID: 4299089089285209827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_103
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 195
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563d3a0923ab97a20800000000000000
+      internalID: 3060682148112749413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_104
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 165
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f6051ed8f6d7570800000000000000
+      internalID: 8466045529687617384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_105
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 195
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e27558d7c0811030800000000000000
+      internalID: 3463691184240947942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_106
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 165
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff437ad4c7500860800000000000000
+      internalID: 7494086282934702067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_107
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 195
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6021a36e8ae0d92a0800000000000000
+      internalID: -6729206149641793018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_108
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 166
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19deaa12f0102b5e0800000000000000
+      internalID: -1895451328668570223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_109
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9273b1ba024f7eaf0800000000000000
+      internalID: -367056423460587735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_110
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 0
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1e7f9bc45a90640800000000000000
+      internalID: 5046746606401479134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_111
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 0
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691cad4222e1644b0800000000000000
+      internalID: -5456640766516739690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_112
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 0
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06e53782e8902230800000000000000
+      internalID: 3612054999849625098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_113
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 0
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce208dfd29c97e580800000000000000
+      internalID: -8797891192410340628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_114
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 0
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c1e6eceaa9f8190800000000000000
+      internalID: -7957971940962067354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_115
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 0
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2024f6dbc3d5ad00800000000000000
+      internalID: 983424966088466478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_116
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 0
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd7c0d02ecb7a6f0800000000000000
+      internalID: -673361940201046575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-single-bubble-in-pixel-art-style-png-image_15608007_117
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 0
+        width: 90
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1912ab45c7a412e0800000000000000
+      internalID: -2155913855784314597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_0: 3906620443477263199
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_1: -2617253103433924704
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_10: 1584112957164181915
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_100: 4566551151766323886
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_101: 7452551418996674375
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_102: 4299089089285209827
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_103: 3060682148112749413
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_104: 8466045529687617384
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_105: 3463691184240947942
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_106: 7494086282934702067
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_107: -6729206149641793018
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_108: -1895451328668570223
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_109: -367056423460587735
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_11: 2533461892817736010
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_110: 5046746606401479134
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_111: -5456640766516739690
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_112: 3612054999849625098
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_113: -8797891192410340628
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_114: -7957971940962067354
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_115: 983424966088466478
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_116: -673361940201046575
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_117: -2155913855784314597
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_12: -4170018090701636869
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_13: 501068005231833681
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_14: -1685622566385240825
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_15: 3244569546278282679
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_16: -5379029828516763015
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_17: 707399856722398453
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_18: -2374971651783478821
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_19: -8135000046299739451
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_2: 5966141780887786258
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_20: -8824611150359310224
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_21: -9046112695451657042
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_22: 76585210270282986
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_23: -1974193503159055386
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_24: 4862674170449330969
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_25: -830985759467268618
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_26: 703367062195163576
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_27: -397037546014692005
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_28: 1142284490970187595
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_29: 6193529182707749939
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_3: -562621158436174059
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_30: 7523873272369665682
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_31: -6178247061901453097
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_32: 7154650706200259396
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_33: 5230876943393678284
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_34: 6476553291739062250
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_35: -1547012011052625850
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_36: -2581128717927331031
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_37: -7305455111997241535
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_38: -301780603798553294
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_39: 178824840786105800
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_4: 5022251242543481955
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_40: 1784184142519753477
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_41: 2483724666700919681
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_42: -814907917052234113
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_43: -2190242283440518628
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_44: 7903418386616088930
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_45: 1909224393265147622
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_46: -6482957559365981615
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_47: 8374103769994545534
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_48: 361375669634885726
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_49: 6315768766180107723
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_5: -411871341769217132
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_50: -3698628671459268773
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_51: 7642350605410328371
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_52: -1671057296831627548
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_53: 2925573769892268803
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_54: 997165993817088709
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_55: 8132209508002968781
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_56: -51981232825748139
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_57: -6300148461842129349
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_58: -8868900085176507586
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_59: 7032843831312682021
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_6: 3809132508535850779
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_60: -473174993968111757
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_61: -8785476273477167335
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_62: 3603986441883032805
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_63: -7558208488778318446
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_64: -1016745598583479007
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_65: 376813962650783692
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_66: -1773996081725379181
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_67: -760463853060384380
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_68: -2085371662447194711
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_69: 7140281877224485375
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_7: 2257096745990527112
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_70: -7201741666869965623
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_71: 7115246691330030633
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_72: -4252380569920354768
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_73: 4425782758766177599
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_74: -4659900208252229962
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_75: 5005615084308544346
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_76: 5005449343141218820
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_77: -5854115081354556094
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_78: 2138306512378470081
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_79: 2438991845077783839
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_8: 4854271349411451255
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_80: -2897701623933450412
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_81: -4530954197383493153
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_82: -4725312168267629663
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_83: 8270758666180654702
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_84: -9002387516531578503
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_85: -3502020527422447377
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_86: 6141712152943500236
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_87: -8084531483935137915
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_88: -6868559783308215071
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_89: 3862510099096641293
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_9: -5511749480966835936
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_90: 4970945425755680307
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_91: 2575883294832033674
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_92: 6710934766757431833
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_93: -14006197612279136
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_94: 2365459492756145901
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_95: -1996499618912152289
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_96: -6502745153758972471
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_97: -2400170592955048804
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_98: -4792302474818631734
+      pngtree-single-bubble-in-pixel-art-style-png-image_15608007_99: 7439736696760903729
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
